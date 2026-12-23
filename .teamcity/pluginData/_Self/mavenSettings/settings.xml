@@ -166,6 +166,12 @@ under the License.
       <url>http://217.198.169.220:8081/repository/maven-public/</url>
       <name>Nexus Public Mirror</name>
    </mirror>
+   <mirror>
+      <id>teamcity-server-allow-http</id>
+      <mirrorOf>teamcity-server</mirrorOf>
+      <url>http://89.169.156.224:8111/app/dsl-plugins-repository</url>
+      <blocked>false</blocked>
+   </mirror>
   </mirrors>
 
   <!-- profiles
