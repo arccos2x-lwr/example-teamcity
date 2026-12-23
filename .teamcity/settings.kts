@@ -48,7 +48,7 @@ object Build : BuildType({
             id = "Maven2_1"
 
             conditions {
-                equals("master", "refs/heads/master")
+                equals("master", "master")
             }
             goals = "clean deploy"
         }
@@ -56,7 +56,7 @@ object Build : BuildType({
             id = "Maven2_2"
 
             conditions {
-                doesNotEqual("not master", "refs/heads/master")
+                doesNotEqual("not master", "master")
             }
             goals = "clean test"
         }
