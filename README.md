@@ -14,25 +14,25 @@ __________
 
 Созданы 3 ВМ, сделан fork (этот):
 
-![Задание 0](https://github.com/arccos2x-lwr/example-teamcity/blob/main/img/00.png)
+![Задание 0](https://github.com/arccos2x-lwr/example-teamcity/blob/master/img/00.png)
 
 # Основная часть
 
 ## 1.	Создайте новый проект в teamcity на основе fork.
 
-![Задание 1](https://github.com/arccos2x-lwr/example-teamcity/blob/main/img/01.png)
+![Задание 1](https://github.com/arccos2x-lwr/example-teamcity/blob/master/img/01.png)
 
 ## 2.	Сделайте autodetect конфигурации.
 
-![Задание 2](https://github.com/arccos2x-lwr/example-teamcity/blob/main/img/02.png)
+![Задание 2](https://github.com/arccos2x-lwr/example-teamcity/blob/master/img/02.png)
 
 ## 3.	Сохраните необходимые шаги, запустите первую сборку master.
 
-![Задание 3](https://github.com/arccos2x-lwr/example-teamcity/blob/main/img/03.png)
+![Задание 3](https://github.com/arccos2x-lwr/example-teamcity/blob/master/img/03.png)
 
 ## 4.	Поменяйте условия сборки: если сборка по ветке master, то должен происходит mvn clean deploy, иначе mvn clean test.
 
-![Задание 4](https://github.com/arccos2x-lwr/example-teamcity/blob/main/img/04.png)
+![Задание 4](https://github.com/arccos2x-lwr/example-teamcity/blob/master/img/04.png)
 
 ## 5.	Для deploy будет необходимо загрузить settings.xml в набор конфигураций maven у teamcity, предварительно записав туда креды для подключения к nexus.
 
@@ -59,7 +59,7 @@ __________
 </settings>
 ```
 
-![Задание 5](https://github.com/arccos2x-lwr/example-teamcity/blob/main/img/05.png)
+![Задание 5](https://github.com/arccos2x-lwr/example-teamcity/blob/master/img/05.png)
 
 ## 6.	В pom.xml необходимо поменять ссылки на репозиторий и nexus.
 
@@ -135,55 +135,55 @@ __________
 
 ## 7.	Запустите сборку по master, убедитесь, что всё прошло успешно и артефакт появился в nexus.
 
-![Задание 7-1](https://github.com/arccos2x-lwr/example-teamcity/blob/main/img/07-01.png)
+![Задание 7-1](https://github.com/arccos2x-lwr/example-teamcity/blob/master/img/07-01.png)
 
-![Задание 7-2](https://github.com/arccos2x-lwr/example-teamcity/blob/main/img/07-02.png)
+![Задание 7-2](https://github.com/arccos2x-lwr/example-teamcity/blob/master/img/07-02.png)
 
 [Артефакт](http://217.198.169.220:8081/repository/maven-releases/org/netology/plaindoll/0.0.2/plaindoll-0.0.2.jar)
 
 ## 8.	Мигрируйте build configuration в репозиторий.
 
-![Задание 8](https://github.com/arccos2x-lwr/example-teamcity/blob/main/img/08.png)
+![Задание 8](https://github.com/arccos2x-lwr/example-teamcity/blob/master/img/08.png)
 
 ## 9.	Создайте отдельную ветку feature/add_reply в репозитории.
 
-![Задание 9](https://github.com/arccos2x-lwr/example-teamcity/blob/main/img/09.png)
+![Задание 9](https://github.com/arccos2x-lwr/example-teamcity/blob/master/img/09.png)
 
 ## 10.	Напишите новый метод для класса Welcomer: метод должен возвращать произвольную реплику, содержащую слово hunter.
 
-![Задание 10](https://github.com/arccos2x-lwr/example-teamcity/blob/main/img/10.png)
+![Задание 10](https://github.com/arccos2x-lwr/example-teamcity/blob/master/img/10.png)
 
 ## 11.	Дополните тест для нового метода на поиск слова hunter в новой реплике.
 
-![Задание 11](https://github.com/arccos2x-lwr/example-teamcity/blob/main/img/11.png)
+![Задание 11](https://github.com/arccos2x-lwr/example-teamcity/blob/master/img/11.png)
 
 ## 12.	Сделайте push всех изменений в новую ветку репозитория.
 
-![Задание 12](https://github.com/arccos2x-lwr/example-teamcity/blob/main/img/12.png)
+![Задание 12](https://github.com/arccos2x-lwr/example-teamcity/blob/master/img/12.png)
 
 ## 13.	Убедитесь, что сборка самостоятельно запустилась, тесты прошли успешно.
 
-![Задание 13](https://github.com/arccos2x-lwr/example-teamcity/blob/main/img/13.png)
+![Задание 13](https://github.com/arccos2x-lwr/example-teamcity/blob/master/img/13.png)
 
 ## 14.	Внесите изменения из произвольной ветки feature/add_reply в master через Merge.
 
-![Задание 14](https://github.com/arccos2x-lwr/example-teamcity/blob/main/img/14.png)
+![Задание 14](https://github.com/arccos2x-lwr/example-teamcity/blob/master/img/14.png)
 
 ## 15.	Убедитесь, что нет собранного артефакта в сборке по ветке master.
 
-![Задание 15-1](https://github.com/arccos2x-lwr/example-teamcity/blob/main/img/15-01.png)
+![Задание 15-1](https://github.com/arccos2x-lwr/example-teamcity/blob/master/img/15-01.png)
 
-![Задание 15-2](https://github.com/arccos2x-lwr/example-teamcity/blob/main/img/15-02.png)
+![Задание 15-2](https://github.com/arccos2x-lwr/example-teamcity/blob/master/img/15-02.png)
 
 ## 16.	Настройте конфигурацию так, чтобы она собирала .jar в артефакты сборки.
 
-![Задание 16](https://github.com/arccos2x-lwr/example-teamcity/blob/main/img/16.png)
+![Задание 16](https://github.com/arccos2x-lwr/example-teamcity/blob/master/img/16.png)
 
 ## 17.	Проведите повторную сборку мастера, убедитесь, что сбора прошла успешно и артефакты собраны.
 
-![Задание 17-1](https://github.com/arccos2x-lwr/example-teamcity/blob/main/img/17-01.png)
+![Задание 17-1](https://github.com/arccos2x-lwr/example-teamcity/blob/master/img/17-01.png)
 
-![Задание 17-2](https://github.com/arccos2x-lwr/example-teamcity/blob/main/img/17-02.png)
+![Задание 17-2](https://github.com/arccos2x-lwr/example-teamcity/blob/master/img/17-02.png)
 
 ## 18.	Проверьте, что конфигурация в репозитории содержит все настройки конфигурации из teamcity.
 
