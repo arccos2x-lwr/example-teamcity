@@ -51,6 +51,7 @@ object Build : BuildType({
                 equals("teamcity.build.branch", "master")
             }
             goals = "clean deploy"
+            userSettingsSelection = "settings.xml"
         }
         maven {
             id = "Maven2_2"

@@ -162,7 +162,7 @@ under the License.
      -->
    <mirror>
       <id>nexus-mirror</id>
-      <mirrorOf>*</mirrorOf>
+      <mirrorOf>external:*</mirrorOf>
       <url>http://217.198.169.220:8081/repository/maven-public/</url>
       <name>Nexus Public Mirror</name>
    </mirror>
