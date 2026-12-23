@@ -171,9 +171,9 @@ __________
 
 ## 15.	Убедитесь, что нет собранного артефакта в сборке по ветке master.
 
-![Задание 15-1](https://github.com/arccos2x-lwr/example-teamcity/blob/master/img/15-01.png)
+![Задание 15-1](https://github.com/arccos2x-lwr/example-teamcity/blob/master/img/15-1.png)
 
-![Задание 15-2](https://github.com/arccos2x-lwr/example-teamcity/blob/master/img/15-02.png)
+![Задание 15-2](https://github.com/arccos2x-lwr/example-teamcity/blob/master/img/15-2.png)
 
 ## 16.	Настройте конфигурацию так, чтобы она собирала .jar в артефакты сборки.
 
@@ -181,9 +181,9 @@ __________
 
 ## 17.	Проведите повторную сборку мастера, убедитесь, что сбора прошла успешно и артефакты собраны.
 
-![Задание 17-1](https://github.com/arccos2x-lwr/example-teamcity/blob/master/img/17-01.png)
+![Задание 17-1](https://github.com/arccos2x-lwr/example-teamcity/blob/master/img/17-1.png)
 
-![Задание 17-2](https://github.com/arccos2x-lwr/example-teamcity/blob/master/img/17-02.png)
+![Задание 17-2](https://github.com/arccos2x-lwr/example-teamcity/blob/master/img/17-2.png)
 
 ## 18.	Проверьте, что конфигурация в репозитории содержит все настройки конфигурации из teamcity.
 
